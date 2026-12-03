@@ -8,6 +8,7 @@
         "cordex6:activity_id": {
             "enum": [
                 "DD",
+                "DD-DBA",
                 "ESD",
                 "FPS-URB-RCC",
                 "CPRCM"
