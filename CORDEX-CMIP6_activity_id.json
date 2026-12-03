@@ -1,6 +1,7 @@
 {
   "activity_id": {
     "DD": "Dynamical downscaling on standard CORDEX continental domains (CORDEX-Domain)",
+    "DD-DBA": "Dynamical downscaling employing dynamic bias adjustment",
     "ESD": "Empirical-statistical downscaling",
     "FPS-URB-RCC": "Flagship Pilot Study (FPS) URBan environments and Regional Climate Change",
     "CPRCM": "Convection-Permitting Regional Climate Modelling"
