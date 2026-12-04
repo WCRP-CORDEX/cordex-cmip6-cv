@@ -1,0 +1,15 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "canrcm5-sbcr-sn",
+    "type": "source",
+    "source": [
+        "Canadian Regional Climate Model version 5 with Systematic Bias Correction with Runtime correction of driving data (2026)",
+        "Canadian Regional Climate Model version 5 with Systematic Bias Correction with Runtime correction of driving data"
+    ],
+    "source_type": "ARCM",
+    "license": {
+        "id": "cordex-cmip6-terms-of-use",
+        "exceptions-contact": null,
+        "source-specific-info": ""
+    }
+}
