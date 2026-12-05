@@ -1,0 +1,6 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "uliege",
+    "type": "organisation",
+    "institution": "Department of Geography, University of Liege, Liege, Belgium"
+}
