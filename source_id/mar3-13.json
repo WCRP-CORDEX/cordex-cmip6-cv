@@ -1,0 +1,15 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "mar3-13",
+    "type": "source",
+    "source": [
+        "The ULiege Regional Climate Model MAR, version 3.13 (2024)",
+        "The ULiege Regional Climate Model MAR, version 3.13"
+    ],
+    "source_type": "ARCM",
+    "license": {
+        "id": "cordex-cmip6-terms-of-use",
+        "exceptions-contact": null,
+        "source-specific-info": ""
+    }
+}
