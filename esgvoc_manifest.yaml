@@ -2,14 +2,9 @@ schema_version: '1'
 project:
   id: cordex-cmip6
   name: CORDEX-CMIP6 Controlled Vocabulary
-cv_version: 4.1.0
-universe_version: 3.4.12
+cv_version: 4.1.1
+universe_version: 3.4.16
 esgvoc:
   min_version: 7.1.0
 release_notes: |
-  - driving_source_id: updated collection model
-  - source_id: updated collection model
-  - activity_id: 1 added
-  - driving_source_id: 1 modified
-  - institution_id: 1 added
-  - source_id: 6 added, 54 modified
+  - Rebuild for universe 3.4.16 (corrected case of CORDEX domain names)
